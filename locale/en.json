@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Cron explain",
+    "description": "Validate cron expressions, explain them in plain English, and calculate the next run times."
+  }
+}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Cron explain">
+  <rect width="128" height="128" rx="28" fill="#0b1220"/>
+  <circle cx="64" cy="64" r="36" fill="none" stroke="#38bdf8" stroke-width="6"/>
+  <g stroke="#64748b" stroke-width="4" stroke-linecap="round">
+    <path d="M64 22v8"/>
+    <path d="M64 98v8"/>
+    <path d="M22 64h8"/>
+    <path d="M98 64h8"/>
+  </g>
+  <path d="M64 64V42" stroke="#fbbf24" stroke-width="6" stroke-linecap="round"/>
+  <path d="M64 64l16 11" stroke="#fbbf24" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="64" cy="64" r="4.5" fill="#f8fafc"/>
+</svg>
