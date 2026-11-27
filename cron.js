@@ -142,7 +142,7 @@ function resolveZone(timezone) {
   }
   const hours = Number(match[2])
   const minutes = Number(match[3])
-  if (hours > 14 || minutes > 59) {
+  if (hours > 14 || minutes > 59 || (hours === 14 && minutes > 0)) {
     throw new CronError('timezone offset must be between -14:00 and +14:00')
   }
   const sign = match[1] === '-' ? -1 : 1

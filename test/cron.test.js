@@ -76,4 +76,5 @@ test('rejects malformed expressions', () => {
   }
   assert.throws(() => nextRuns(parseCron('* * * * *'), { from: 'not-a-date' }), CronError)
   assert.throws(() => nextRuns(parseCron('* * * * *'), { timezone: 'Asia/Shanghai' }), CronError)
+  assert.throws(() => nextRuns(parseCron('* * * * *'), { timezone: '+14:01' }), CronError)
 })

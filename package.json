@@ -39,6 +39,7 @@
   },
   "icon": "./icon.svg",
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "prepublishOnly": "npm test"
   }
 }
