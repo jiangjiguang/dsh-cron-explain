@@ -40,5 +40,13 @@
   "scripts": {
     "test": "node --test",
     "prepublishOnly": "npm test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jiangjiguang/dsh-cron-explain.git"
+  },
+  "homepage": "https://github.com/jiangjiguang/dsh-cron-explain#readme",
+  "bugs": {
+    "url": "https://github.com/jiangjiguang/dsh-cron-explain/issues"
   }
 }
